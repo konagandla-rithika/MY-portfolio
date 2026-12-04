@@ -1,0 +1,352 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konagandla Rithika | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="pageLoader">
+    <div class="loader-ring"></div>
+    <p>Loading portfolio...</p>
+  </div>
+
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <aside class="social-sidebar">
+    <a href="https://github.com/konagandla-rithika" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/konagandla-rithika-93b16b344/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="mailto:youremail@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Konag<span>R.</span></a>
+      <nav class="nav" id="navbar">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-particles"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy" data-aos="fade-up" data-aos-duration="1200">
+          <p class="eyebrow">Hello, I am</p>
+          <h1>Konagandla Rithika</h1>
+          <p class="hero-title"><span class="typing"></span></p>
+          <p class="hero-text">
+            I am a B.Tech student passionate about Full Stack Development, Artificial Intelligence, AWS Cloud, and DevOps. I enjoy building responsive websites and continuously learning new technologies.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="#" class="btn btn-download">Download Resume</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card glass-card">
+              <h3><span class="counter" data-target="7">0</span>+</h3>
+              <p>Projects</p>
+            </div>
+            <div class="stat-card glass-card">
+              <h3><span class="counter" data-target="4">0</span>+</h3>
+              <p>Certifications</p>
+            </div>
+            <div class="stat-card glass-card">
+              <h3><span class="counter" data-target="8">0</span>+</h3>
+              <p>Technologies</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-profile" data-aos="zoom-in" data-aos-duration="1300">
+          <div class="profile-ring glass-card">
+            <img
+              src="assets/profile-main.jpg"
+              alt="Konagandla Rithika"
+              class="profile-img"
+              onerror="this.onerror=null;this.src='assets/profile.svg';"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-about" id="about">
+      <div class="container about-grid">
+        <div class="about-image" data-aos="fade-right" data-aos-duration="1200">
+          <img src="assets/profile-about.jpg" alt="Konagandla Rithika" class="about-photo" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/profile.svg';" />
+        </div>
+        <div class="about-content" data-aos="fade-left" data-aos-duration="1200">
+          <span class="section-label">About Me</span>
+          <h2>Passionate about building user-friendly apps and cloud-powered solutions.</h2>
+          <p>
+            I am a B.Tech student passionate about Full Stack Development, Artificial Intelligence, AWS Cloud, and DevOps. I enjoy building responsive websites and continuously learning new technologies. I am enthusiastic about solving real-world problems through technology and building innovative and user-friendly applications.
+          </p>
+          <div class="about-list">
+            <div><strong>Course:</strong> B.Tech Student</div>
+            <div><strong>Focus:</strong> AI, Cloud, Full Stack</div>
+            <div><strong>Tools:</strong> GitHub, VS Code, Docker, AWS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up" data-aos-duration="1000">
+          <span class="section-label">Services</span>
+          <h2>What I offer to clients and teams.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card glass-card" data-aos="fade-up" data-aos-duration="1100">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Web Development</h3>
+            <p>Responsive web apps built with clean UI, modern performance, and production-ready structure.</p>
+          </article>
+          <article class="service-card glass-card" data-aos="fade-up" data-aos-duration="1200">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <h3>Cloud & DevOps</h3>
+            <p>AWS-powered deployments, CI/CD workflows, containerization, and development automation.</p>
+          </article>
+          <article class="service-card glass-card" data-aos="fade-up" data-aos-duration="1300">
+            <i class="fa-solid fa-robot"></i>
+            <h3>AI Solutions</h3>
+            <p>AI-powered prototypes, predictive applications, and intelligent automation for real business problems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up" data-aos-duration="1000">
+          <span class="section-label">My Journey</span>
+          <h2>Education, internships, and notable achievements.</h2>
+        </div>
+        <div class="journey-grid">
+          <div class="journey-card glass-card" data-aos="fade-right" data-aos-duration="1100">
+            <span class="journey-year">2026</span>
+            <h3>Thiranex Full Stack Developer Internship</h3>
+            <p>Developed responsive applications and collaborated on frontend, backend, and deployment strategies.</p>
+          </div>
+          <div class="journey-card glass-card" data-aos="fade-right" data-aos-duration="1200">
+            <span class="journey-year">2026</span>
+            <h3>EduSkills Generative AI Internship</h3>
+            <p>Created generative AI experiments, prompt engineering flows, and model-based solutions.</p>
+          </div>
+          <div class="journey-card glass-card" data-aos="fade-right" data-aos-duration="1300">
+            <span class="journey-year">2026</span>
+            <h3>AI & Cloud Projects</h3>
+            <p>Built face attendance systems, safety alert tools, and cloud-backed applications.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-skills" id="skills">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up" data-aos-duration="1000">
+          <span class="section-label">Skills</span>
+          <h2>Expertise across technologies and platforms.</h2>
+        </div>
+        <div class="skills-layout">
+          <div class="skill-bars" data-aos="fade-right" data-aos-duration="1100">
+            <div class="skill-item">
+              <span>HTML</span>
+              <div class="progress"><span style="width:95%"></span></div>
+            </div>
+            <div class="skill-item">
+              <span>CSS</span>
+              <div class="progress"><span style="width:92%"></span></div>
+            </div>
+            <div class="skill-item">
+              <span>JavaScript</span>
+              <div class="progress"><span style="width:88%"></span></div>
+            </div>
+            <div class="skill-item">
+              <span>Python</span>
+              <div class="progress"><span style="width:82%"></span></div>
+            </div>
+          </div>
+          <div class="skill-circles" data-aos="fade-left" data-aos-duration="1100">
+            <div class="circle-card glass-card">
+              <div class="circle-chart" data-percent="90"><span>Git</span></div>
+            </div>
+            <div class="circle-card glass-card">
+              <div class="circle-chart" data-percent="85"><span>AWS</span></div>
+            </div>
+            <div class="circle-card glass-card">
+              <div class="circle-chart" data-percent="78"><span>Docker</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-experience" id="experience">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up" data-aos-duration="1000">
+          <span class="section-label">Experience</span>
+          <h2>Internships and professional growth.</h2>
+        </div>
+        <div class="timeline" data-aos="fade-up" data-aos-duration="1200">
+          <div class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h3>Thiranex Full Stack Developer Internship</h3>
+            <p>Collaborated with a team to deliver polished web applications and backend integrations.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h3>EduSkills Generative AI Internship</h3>
+            <p>Built and tested AI-powered experiences while exploring prompt design and model deployment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-projects" id="projects">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up" data-aos-duration="1000">
+          <span class="section-label">Projects</span>
+          <h2>Core projects focused on attendance, safety, and agriculture.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card glass-card" data-aos="zoom-in" data-aos-duration="1100">
+            <div class="project-image project-5"></div>
+            <div class="project-content">
+              <h3>Smart Attendance System</h3>
+              <p>Facial recognition attendance tracker designed for accurate and automated student monitoring.</p>
+              <p class="project-meta"><strong>Tech:</strong> Python, OpenCV</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-tertiary">GitHub</a>
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card" data-aos="zoom-in" data-aos-duration="1200">
+            <div class="project-image project-6"></div>
+            <div class="project-content">
+              <h3>Domestic Violence Detection System</h3>
+              <p>Safety alert platform for identifying high-risk situations and helping generate emergency responses.</p>
+              <p class="project-meta"><strong>Tech:</strong> Python, Alert Systems</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-tertiary">GitHub</a>
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card" data-aos="zoom-in" data-aos-duration="1300">
+            <div class="project-image project-7"></div>
+            <div class="project-content">
+              <h3>Smart Agriculture System</h3>
+              <p>Agriculture monitoring system with data-driven insights for crop health and farm optimization.</p>
+              <p class="project-meta"><strong>Tech:</strong> Python, IoT, Data Analytics</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-tertiary">GitHub</a>
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up" data-aos-duration="1000">
+          <span class="section-label">Certifications</span>
+          <h2>Recognitions and achievements.</h2>
+        </div>
+        <div class="certifications-grid" data-aos="fade-up" data-aos-duration="1200">
+          <div class="cert-card glass-card">
+            <i class="fa-solid fa-award"></i>
+            <h3>Microsoft Skill Fest Badge</h3>
+          </div>
+          <div class="cert-card glass-card">
+            <i class="fa-brands fa-aws"></i>
+            <h3>AWS Cloud Practitioner</h3>
+          </div>
+          <div class="cert-card glass-card">
+            <i class="fa-solid fa-robot"></i>
+            <h3>AI-ML Virtual Internship</h3>
+          </div>
+          <div class="cert-card glass-card">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Generative AI Internship</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-card glass-card" data-aos="fade-right" data-aos-duration="1200">
+          <div class="contact-card-top">
+            <img src="assets/profile-main.jpg" alt="Konagandla Rithika" class="contact-photo" onerror="this.onerror=null;this.src='assets/profile.svg';" />
+            <div>
+              <span class="section-label">Say Hello</span>
+              <h2>Let's create your next idea.</h2>
+            </div>
+          </div>
+          <p>Reach out for collaborations, internships, or technical discussions.</p>
+          <div class="contact-details">
+            <div><i class="fa-solid fa-envelope"></i><a href="mailto:youremail@example.com">youremail@example.com</a></div>
+            <div><i class="fa-brands fa-github"></i><a href="https://github.com/konagandla-rithika" target="_blank">github.com/konagandla-rithika</a></div>
+            <div><i class="fa-brands fa-linkedin"></i><a href="https://www.linkedin.com/in/konagandla-rithika-93b16b344/" target="_blank">linkedin.com/in/konagandla-rithika-93b16b344/</a></div>
+          </div>
+        </div>
+        <form class="contact-form glass-card" id="contactForm" data-aos="fade-left" data-aos-duration="1200" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note">Your message will be ready to send when you connect a backend service.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Konagandla Rithika. Crafted for placements, internships, and professional sharing.</p>
+      <div class="footer-social">
+        <a href="https://github.com/konagandla-rithika" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/konagandla-rithika-93b16b344/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:youremail@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

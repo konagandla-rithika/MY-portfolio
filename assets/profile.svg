@@ -1,0 +1,18 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F6EFF" />
+      <stop offset="1" stop-color="#2EE7FF" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(540 260) rotate(90) scale(360)">
+      <stop stop-color="#ffffff" stop-opacity="0.42" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" rx="80" fill="url(#bg)" />
+  <circle cx="540" cy="260" r="205" fill="url(#glow)" />
+  <circle cx="400" cy="320" r="160" fill="#eef4ff" />
+  <rect x="240" y="540" width="320" height="120" rx="40" fill="#eef4ff" />
+  <text x="400" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="138" fill="#1B2A4D" font-weight="700">KR</text>
+  <text x="400" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" fill="#34456f">Profile</text>
+</svg>
